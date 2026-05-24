@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURIVIA — Yapay Zekâ Hukuk İşletim Sistemi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Particle Canvas -->
+<canvas id="universe-canvas"></canvas>
+
+<!-- Navigation -->
+<nav id="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <div class="logo-orb"></div>
+      <span class="logo-text">AURIVIA</span>
+      <span class="logo-tag">AI LEGAL OS</span>
+    </div>
+    <div class="nav-links">
+      <a href="#modules">Modüller</a>
+      <a href="#features">Özellikler</a>
+      <a href="#enterprise">Kurumsal</a>
+      <a href="#contact">İletişim</a>
+    </div>
+    <div class="nav-cta">
+      <button class="btn-ghost">Demo Talep Et</button>
+      <button class="btn-primary">Sisteme Gir</button>
+    </div>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#modules">Modüller</a>
+  <a href="#features">Özellikler</a>
+  <a href="#enterprise">Kurumsal</a>
+  <a href="#contact">İletişim</a>
+  <button class="btn-primary" style="margin-top:1rem;">Sisteme Gir</button>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg-grid"></div>
+
+  <div class="hero-center">
+    <div class="hero-badge">
+      <div class="badge-dot"></div>
+      <span>Canlı Sistem — 2026 Sürümü Aktif</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line1">Hukukun</span>
+      <span class="line2 gradient-text">Yapay Zekâ</span>
+      <span class="line3">İşletim Sistemi</span>
+    </h1>
+
+    <p class="hero-sub">
+      AURIVIA, kurumsal hukuki operasyonları gerçek zamanlı analiz eden,<br />
+      riskleri öngören, süreçleri otomatikleştiren ve<br />
+      stratejik kararları destekleyen yapay zekâ destekli hukuk altyapısıdır.
+    </p>
+
+    <div class="hero-actions">
+      <button class="btn-hero-primary" id="hero-cta">
+        <span class="btn-glow"></span>
+        <span>Sistemi Keşfet</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </button>
+      <button class="btn-hero-ghost">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+        <span>Tanıtım Videosu</span>
+      </button>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num" data-target="94">0</span><span class="stat-suffix">%</span>
+        <span class="stat-label">Risk Tespit Oranı</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="73">0</span><span class="stat-suffix">%</span>
+        <span class="stat-label">Süreç Otomasyonu</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="12">0</span><span class="stat-suffix">x</span>
+        <span class="stat-label">Operasyonel Hız</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="500">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Kurumsal Kullanıcı</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Holographic Core Orb -->
+  <div class="hero-orb-container">
+    <div class="orb-core">
+      <div class="orb-ring ring-1"></div>
+      <div class="orb-ring ring-2"></div>
+      <div class="orb-ring ring-3"></div>
+      <div class="orb-inner">
+        <div class="orb-pulse"></div>
+        <span>AI</span>
+      </div>
+    </div>
+    <div class="orb-label top-left">Sözleşme Analizi</div>
+    <div class="orb-label top-right">Risk Zekâsı</div>
+    <div class="orb-label bottom-left">Uyumluluk</div>
+    <div class="orb-label bottom-right">Karar Desteği</div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Aşağı Kaydır</span>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span>Hukuki Risk Analizi</span>
+    <span class="sep">◆</span>
+    <span>Sözleşme Zekâsı</span>
+    <span class="sep">◆</span>
+    <span>Due Diligence Motoru</span>
+    <span class="sep">◆</span>
+    <span>Süreç Otomasyonu</span>
+    <span class="sep">◆</span>
+    <span>Sanal Veri Odası</span>
+    <span class="sep">◆</span>
+    <span>Toplantı Zekâsı</span>
+    <span class="sep">◆</span>
+    <span>Karar Destek Sistemi</span>
+    <span class="sep">◆</span>
+    <span>Uyumluluk Merkezi</span>
+    <span class="sep">◆</span>
+    <span>Kurumsal Performans</span>
+    <span class="sep">◆</span>
+    <span>UYAP Entegrasyonu</span>
+    <span class="sep">◆</span>
+    <span>Hukuki Risk Analizi</span>
+    <span class="sep">◆</span>
+    <span>Sözleşme Zekâsı</span>
+    <span class="sep">◆</span>
+    <span>Due Diligence Motoru</span>
+    <span class="sep">◆</span>
+    <span>Süreç Otomasyonu</span>
+    <span class="sep">◆</span>
+    <span>Sanal Veri Odası</span>
+    <span class="sep">◆</span>
+  </div>
+</div>
+
+<!-- COMMAND CORE -->
+<section class="command-core section-dark" id="core">
+  <div class="section-noise"></div>
+  <div class="container">
+    <div class="section-badge">
+      <div class="badge-dot cyan"></div>
+      <span>Çekirdek Sistem</span>
+    </div>
+    <h2 class="section-title">Yapay Zekâ Hukuk<br /><span class="gradient-text">Komuta Merkezi</span></h2>
+    <p class="section-sub">
+      AURIVIA'nın beyin merkezi. Tüm kurumsal hukuki operasyonları gerçek zamanlı<br />
+      izleyen, analiz eden ve yönlendiren merkezi yapay zekâ çekirdeği.
+    </p>
+
+    <div class="command-grid">
+      <div class="command-visual">
+        <div class="central-sphere">
+          <div class="sphere-glow"></div>
+          <div class="sphere-ring sr-1"></div>
+          <div class="sphere-ring sr-2"></div>
+          <div class="sphere-ring sr-3"></div>
+          <div class="sphere-core">
+            <div class="core-text">AURIVIA<br /><small>AI CORE</small></div>
+          </div>
+          <div class="node-orbit">
+            <div class="orb-node n1">Sözleşme</div>
+            <div class="orb-node n2">Risk</div>
+            <div class="orb-node n3">Süreç</div>
+            <div class="orb-node n4">Uyumluluk</div>
+          </div>
+        </div>
+      </div>
+      <div class="command-info">
+        <div class="info-card ic-active">
+          <div class="ic-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <div>
+            <h4>Gerçek Zamanlı Orkestrasyon</h4>
+            <p>Tüm hukuki süreçleri eş zamanlı izleyen ve yönlendiren AI motoru</p>
+          </div>
+          <div class="ic-status active">Aktif</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-icon cyan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div>
+            <h4>Öngörücü Analiz Motoru</h4>
+            <p>Kurumsal hukuki riskleri oluşmadan önce tespit eden tahminsel AI</p>
+          </div>
+          <div class="ic-status">Çalışıyor</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-icon violet">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h4>Kurumsal Zekâ Katmanı</h4>
+            <p>Organizasyonel yasal operasyonları analiz eden üst zekâ sistemi</p>
+          </div>
+          <div class="ic-status">Hazır</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-icon gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><rect x="2" y="3" width="20" height="14" rx="2"/><polyline points="8 21 12 17 16 21"/></svg>
+          </div>
+          <div>
+            <h4>Yönetici Karar Desteği</h4>
+            <p>C-suite yöneticiler için stratejik hukuki içgörü ve senaryo simülasyonu</p>
+          </div>
+          <div class="ic-status">Aktif</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODULES -->
+<section class="modules" id="modules">
+  <div class="container">
+    <div class="section-badge">
+      <div class="badge-dot violet"></div>
+      <span>Sistem Modülleri</span>
+    </div>
+    <h2 class="section-title">Entegre Hukuk<br /><span class="gradient-text">Zekâ Ekosistemi</span></h2>
+    <p class="section-sub">
+      AURIVIA'nın dokuz ana modülü birbirine entegre çalışarak<br />
+      kurumsal hukuki operasyonların tam kontrolünü sağlar.
+    </p>
+
+    <div class="modules-grid">
+
+      <!-- Module 1 -->
+      <div class="mod-card" data-index="1">
+        <div class="mod-glow"></div>
+        <div class="mod-header">
+          <div class="mod-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <span class="mod-num">01</span>
+        </div>
+        <h3>Sözleşme<br />Zekâ Motoru</h3>
+        <p>Maddeleri analiz eder, riskli hükümleri tespit eder, eksik maddeleri saptar, çelişkileri bulur ve risk skoru üretir.</p>
+        <div class="mod-tags">
+          <span>Risk Skoru</span>
+          <span>Madde Analizi</span>
+          <span>Çelişki Tespiti</span>
+        </div>
+        <div class="mod-footer">
+          <div class="mod-metric">
+            <span class="metric-val">2.4s</span>
+            <span class="metric-label">Ortalama Analiz</span>
+          </div>
+          <button class="mod-btn">İncele →</button>
+        </div>
+      </div>
+
+      <!-- Module 2 -->
+      <div class="mod-card" data-index="2">
+        <div class="mod-glow violet"></div>
+        <div class="mod-header">
+          <div class="mod-icon violet">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </div>
+          <span class="mod-num">02</span>
+        </div>
+        <h3>Due Diligence<br />Motoru</h3>
+        <p>M&A süreçleri için kurumsal hukuki tarama, IP analizi, iş hukuku denetimi ve işlem güvenilirlik skoru.</p>
+        <div class="mod-tags">
+          <span>M&A Analizi</span>
+          <span>IP Taraması</span>
+          <span>Risk Skoru</span>
+        </div>
+        <div class="mod-footer">
+          <div class="mod-metric">
+            <span class="metric-val">98%</span>
+            <span class="metric-label">Doğruluk Oranı</span>
+          </div>
+          <button class="mod-btn violet">İncele →</button>
+        </div>
+      </div>
+
+      <!-- Module 3 -->
+      <div class="mod-card" data-index="3">
+        <div class="mod-glow cyan"></div>
+        <div class="mod-header">
+          <div class="mod-icon cyan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <span class="mod-num">03</span>
+        </div>
+        <h3>Hukuki Süreç<br />Otomasyonu</h3>
+        <p>Dava zaman çizelgeleri, otomatik hatırlatmalar, zamanaşımı tespiti, görev otomasyonu ve akıllı yönlendirme.</p>
+        <div class="mod-tags">
+          <span>Otomatik Akış</span>
+          <span>Zamanaşımı</span>
+          <span>Görev Yönetimi</span>
+        </div>
+        <div class="mod-footer">
+          <div class="mod-metric">
+            <span class="metric-val">73%</span>
+            <span class="metric-label">Süreç Tasarrufu</span>
+          </div>
+          <button class="mod-btn cyan">İncele →</button>
+        </div>
+      </div>
+
+      <!-- Module 4 -->
+      <div class="mod-card" data-index="4">
+        <div class="mod-glow gold"></div>
+        <div class="mod-header">
+          <div class="mod-icon gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><rect x="2" y="2" width="9" height="9"/><rect x="13" y="2" width="9" height="9"/><rect x="2" y="13" width="9" height="9"/><rect x="13" y="13" width="9" height="9"/></svg>
+          </div>
+          <span class="mod-num">04</span>
+        </div>
+        <h3>Sanal<br />Veri Odası</h3>
+        <p>Akıllı belge kümeleme, erişim kontrol sistemleri, sürüm yönetimi, güvenli paylaşım ve AI belge indeksleme.</p>
+        <div class="mod-tags">
+          <span>Güvenli Paylaşım</span>
+          <span>Sürüm Takibi</span>
+          <span>AI İndeks</span>
+        </div>
+        <div class="mod-footer">
+          <div class="mod-metric">
+            <span class="metric-val">256-bit</span>
+            <span class="metric-label">Şifreleme</span>
+          </div>
+          <button class="mod-btn gold">İncele →</button>
+        </div>
+      </div>
+
+      <!-- Module 5 -->
+      <div class="mod-card" data-index="5">
+        <div class="mod-glow"></div>
+        <div class="mod-header">
+          <div class="mod-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <span class="mod-num">05</span>
+        </div>
+        <h3>Toplantı<br />Zekâ Sistemi</h3>
+        <p>Canlı transkripsiyon, AI özet üretimi, aksiyon kalemi çıkarma, risk ifade tespiti ve hukuki öneri sistemi.</p>
+        <div class="mod-tags">
+          <span>Canlı Transkript</span>
+          <span>Risk Tespiti</span>
+          <span>Aksiyon Kalemi</span>
+        </div>
+        <div class="mod-footer">
+          <div class="mod-metric">
+            <span class="metric-val">99.2%</span>
+            <span class="metric-label">Transkript Doğruluğu</span>
+          </div>
+          <button class="mod-btn">İncele →</button>
+        </div>
+      </div>
+
+      <!-- Module 6 -->
+      <div class="mod-card" data-index="6">
+        <div class="mod-glow violet"></div>
+        <div class="mod-header">
+          <div class="mod-icon violet">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <span class="mod-num">06</span>
+        </div>
+        <h3>Risk & Uyumluluk<br />Merkezi</h3>
+        <p>Uyumluluk seviyeleri, departman risk skorları, operasyonel verimlilik analizi ve kritik hukuki uyarı sistemi.</p>
+        <div class="mod-tags">
+          <span>Risk Haritası</span>
+          <span>Uyumluluk</span>
+          <span>Departman Skoru</span>
+        </div>
+        <div class="mod-footer">
+          <div class="mod-metric">
+            <span class="metric-val">94%</span>
+            <span class="metric-label">Risk Tespit Oranı</span>
+          </div>
+          <button class="mod-btn violet">İncele →</button>
+        </div>
+      </div>
+
+      <!-- Module 7 -->
+      <div class="mod-card" data-index="7">
+        <div class="mod-glow cyan"></div>
+        <div class="mod-header">
+          <div class="mod-icon cyan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          </div>
+          <span class="mod-num">07</span>
+        </div>
+        <h3>Karar Destek<br />Sistemi</h3>
+        <p>Alternatif senaryo üretimi, kriz simülasyonu, stratejik hukuki öneriler ve anlaşmazlık olasılığı tahmini.</p>
+        <div class="mod-tags">
+          <span>Senaryo Analizi</span>
+          <span>Kriz Simülasyonu</span>
+          <span>Tahminsel AI</span>
+        </div>
+        <div class="mod-footer">
+          <div class="mod-metric">
+            <span class="metric-val">87%</span>
+            <span class="metric-label">Senaryo Doğruluğu</span>
+          </div>
+          <button class="mod-btn cyan">İncele →</button>
+        </div>
+      </div>
+
+      <!-- Module 8 -->
+      <div class="mod-card" data-index="8">
+        <div class="mod-glow gold"></div>
+        <div class="mod-header">
+          <div class="mod-icon gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <span class="mod-num">08</span>
+        </div>
+        <h3>Kurumsal Performans<br />Zekâsı</h3>
+        <p>Avukat ve ekip performans analitiği, verimlilik takibi, yetkinlik analizi ve zeki görev dağılımı.</p>
+        <div class="mod-tags">
+          <span>Performans Takibi</span>
+          <span>Yetkinlik Analizi</span>
+          <span>Görev Dağılımı</span>
+        </div>
+        <div class="mod-footer">
+          <div class="mod-metric">
+            <span class="metric-val">12x</span>
+            <span class="metric-label">Operasyonel Hız</span>
+          </div>
+          <button class="mod-btn gold">İncele →</button>
+        </div>
+      </div>
+
+      <!-- Module 9 — Wide -->
+      <div class="mod-card mod-wide" data-index="9">
+        <div class="mod-glow violet wide"></div>
+        <div class="mod-wide-content">
+          <div>
+            <div class="mod-header">
+              <div class="mod-icon violet">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <span class="mod-num">09</span>
+            </div>
+            <h3>Kurumsal Entegrasyon<br />Altyapısı</h3>
+            <p>UYAP, e-Devlet, özel bulut mimarisi ve kurumsal güvenlik sistemleri ile tam entegrasyon. Özel AI modeli eğitimi ve rol bazlı erişim kontrolü.</p>
+            <div class="mod-tags">
+              <span>UYAP Entegrasyonu</span>
+              <span>e-Devlet</span>
+              <span>Özel AI Modeli</span>
+              <span>On-Premise</span>
+            </div>
+          </div>
+          <div class="mod-wide-visual">
+            <div class="integration-nodes">
+              <div class="int-node">UYAP</div>
+              <div class="int-node active">AURIVIA</div>
+              <div class="int-node">e-Devlet</div>
+              <div class="int-node">ERP</div>
+              <div class="int-node">CRM</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features section-dark" id="features">
+  <div class="section-noise"></div>
+  <div class="container">
+    <div class="section-badge">
+      <div class="badge-dot"></div>
+      <span>Temel Özellikler</span>
+    </div>
+    <h2 class="section-title">Hukuki Zekânın<br /><span class="gradient-text">Sınırlarını Yeniden Çiz</span></h2>
+
+    <div class="features-list">
+      <div class="feat-item">
+        <div class="feat-num">01</div>
+        <div class="feat-content">
+          <h3>Öngörücü Risk Motoru</h3>
+          <p>Kurumsal hukuki riskleri gerçekleşmeden önce tespit eden makine öğrenmesi modeli. Sözleşme anlaşmazlıkları, uyumluluk ihlalleri ve operasyonel tehditler için erken uyarı sistemi.</p>
+        </div>
+        <div class="feat-visual">
+          <div class="feat-bar-group">
+            <div class="feat-bar" style="--w:94%;--c:var(--violet)"><span>Risk Tespiti</span><div class="bar-fill"><div class="bar-val">94%</div></div></div>
+            <div class="feat-bar" style="--w:87%;--c:var(--cyan)"><span>Öngörü Doğruluğu</span><div class="bar-fill"><div class="bar-val">87%</div></div></div>
+            <div class="feat-bar" style="--w:99%;--c:var(--violet-light)"><span>Sistem Güvenilirliği</span><div class="bar-fill"><div class="bar-val">99%</div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feat-item reverse">
+        <div class="feat-num">02</div>
+        <div class="feat-content">
+          <h3>Uzamsal AI Kontrol Paneli</h3>
+          <p>Tüm hukuki operasyonları tek bir holografik arayüzden yönetin. Gerçek zamanlı veri akışı, interaktif risk haritaları ve anlık kararlar için tasarlanmış uzamsal kontrol merkezi.</p>
+        </div>
+        <div class="feat-visual">
+          <div class="mini-dashboard">
+            <div class="mini-stat active">
+              <div class="mini-dot"></div>
+              <span>23 Aktif Sözleşme</span>
+            </div>
+            <div class="mini-stat warn">
+              <div class="mini-dot warn"></div>
+              <span>5 Risk Uyarısı</span>
+            </div>
+            <div class="mini-stat ok">
+              <div class="mini-dot ok"></div>
+              <span>Uyumluluk: %96</span>
+            </div>
+            <div class="mini-stat active">
+              <div class="mini-dot"></div>
+              <span>8 Görev Bekliyor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feat-item">
+        <div class="feat-num">03</div>
+        <div class="feat-content">
+          <h3>Adaptif AI Modeli Eğitimi</h3>
+          <p>AURIVIA kurumunuzu öğrenir. Kendi hukuki geçmişinizden beslenen özel AI modeli, sektörünüze ve kurumunuzun dinamiklerine göre sürekli gelişir ve daha isabetli içgörüler üretir.</p>
+        </div>
+        <div class="feat-visual">
+          <div class="training-visual">
+            <div class="train-ring">
+              <div class="train-dot" style="--a:0deg"></div>
+              <div class="train-dot" style="--a:72deg"></div>
+              <div class="train-dot" style="--a:144deg"></div>
+              <div class="train-dot" style="--a:216deg"></div>
+              <div class="train-dot" style="--a:288deg"></div>
+            </div>
+            <div class="train-center">AI</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ENTERPRISE -->
+<section class="enterprise" id="enterprise">
+  <div class="container">
+    <div class="section-badge">
+      <div class="badge-dot gold"></div>
+      <span>Kurumsal Altyapı</span>
+    </div>
+    <h2 class="section-title">Enterprise-Grade<br /><span class="gradient-text">Hukuk Altyapısı</span></h2>
+    <p class="section-sub">
+      Büyük ölçekli kurumlar için tasarlanmış güvenlik, ölçeklenebilirlik<br />
+      ve entegrasyon altyapısı.
+    </p>
+
+    <div class="enterprise-grid">
+      <div class="ent-card">
+        <div class="ent-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h4>Kurumsal Güvenlik</h4>
+        <p>SOC 2 Type II uyumlu altyapı. 256-bit AES şifreleme, sıfır bilgi mimarisi ve tam denetim kaydı.</p>
+        <ul>
+          <li>Çok Faktörlü Kimlik Doğrulama</li>
+          <li>Rol Bazlı Erişim Kontrolü</li>
+          <li>Tam Denetim Kaydı</li>
+        </ul>
+      </div>
+      <div class="ent-card active">
+        <div class="ent-glow"></div>
+        <div class="ent-icon violet">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+        </div>
+        <h4>On-Premise & Özel Bulut</h4>
+        <p>Verileriniz kurumunuzun altyapısında kalır. Özel bulut veya tamamen on-premise kurulum seçenekleri.</p>
+        <ul>
+          <li>Özel Sunucu Kurulumu</li>
+          <li>Hibrit Bulut Mimarisi</li>
+          <li>Özel AI Model Eğitimi</li>
+        </ul>
+      </div>
+      <div class="ent-card">
+        <div class="ent-icon cyan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        </div>
+        <h4>UYAP & e-Devlet Entegrasyonu</h4>
+        <p>Türkiye'nin resmi hukuki altyapısıyla doğrudan entegrasyon. UYAP portal ve e-Devlet sistemleri ile senkronizasyon.</p>
+        <ul>
+          <li>UYAP Portal Entegrasyonu</li>
+          <li>e-Devlet Bağlantısı</li>
+          <li>MERSİS & SGK Entegrasyonu</li>
+        </ul>
+      </div>
+      <div class="ent-card">
+        <div class="ent-icon gold">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h4>Uyumluluk Sertifikaları</h4>
+        <p>KVKK, GDPR ve sektör bazlı uyumluluk gereksinimlerine tam uyumlu platform mimarisi.</p>
+        <ul>
+          <li>KVKK Tam Uyumu</li>
+          <li>ISO 27001 Sertifikalı</li>
+          <li>GDPR Uyumlu Altyapı</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials section-dark">
+  <div class="section-noise"></div>
+  <div class="container">
+    <div class="section-badge">
+      <div class="badge-dot cyan"></div>
+      <span>Müşteri Görüşleri</span>
+    </div>
+    <h2 class="section-title">Kurumların<br /><span class="gradient-text">AURIVIA Deneyimi</span></h2>
+
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"AURIVIA ile sözleşme inceleme süremiz 8 saatten 20 dakikaya düştü. AI'ın tespit ettiği riskler, manuel süreçte gözden kaçırdığımız kritik maddeleri içeriyordu."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">AK</div>
+          <div>
+            <strong>Ayşe Kaya</strong>
+            <span>Genel Hukuk Müşaviri, Fortune 500 Şirketi</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card featured">
+        <div class="testi-glow"></div>
+        <div class="testi-stars">★★★★★</div>
+        <p>"Due diligence süreçlerimizde AURIVIA kullanmaya başladıktan sonra M&A anlaşmalarımızdaki hukuki risk oranı %67 düştü. Sistem, insan gözünün kaçıracağı detayları yakalıyor."</p>
+        <div class="testi-author">
+          <div class="testi-avatar violet">MB</div>
+          <div>
+            <strong>Mehmet Bozkurt</strong>
+            <span>Baş Hukuk Sorumlusu, Teknoloji Holdingi</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Kurumsal uyumluluk takibini AURIVIA üzerinden yönetiyoruz. Gerçek zamanlı risk gösterge paneli, yönetim kuruluna sunduğumuz raporların kalitesini tamamen değiştirdi."</p>
+        <div class="testi-author">
+          <div class="testi-avatar cyan">ZD</div>
+          <div>
+            <strong>Zeynep Demir</strong>
+            <span>Uyumluluk Direktörü, Finans Kurumu</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-bg"></div>
+  <div class="container">
+    <div class="cta-content">
+      <div class="cta-badge">
+        <div class="badge-dot"></div>
+        <span>Demo Talebi</span>
+      </div>
+      <h2>Hukuk Operasyonlarınızı<br /><span class="gradient-text">Yapay Zekâyla Dönüştürün</span></h2>
+      <p>AURIVIA'nın kurumunuza özel demo sunumu için hemen başvurun.<br />30 dakikalık live demo ile sistemin tüm kapasitesini keşfedin.</p>
+      <div class="cta-actions">
+        <button class="btn-hero-primary large">
+          <span class="btn-glow"></span>
+          <span>Ücretsiz Demo Talep Et</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <button class="btn-hero-ghost">
+          <span>Teknik Dokümantasyon</span>
+        </button>
+      </div>
+      <div class="cta-trust">
+        <span>KVKK Uyumlu</span>
+        <span class="dot">·</span>
+        <span>ISO 27001</span>
+        <span class="dot">·</span>
+        <span>SOC 2 Type II</span>
+        <span class="dot">·</span>
+        <span>UYAP Entegre</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-badge">
+          <div class="badge-dot violet"></div>
+          <span>İletişim</span>
+        </div>
+        <h2>Demo & Kurumsal<br /><span class="gradient-text">İletişim</span></h2>
+        <p>Kurumunuza özel sunum ve fiyatlandırma için ekibimizle iletişime geçin.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>kurumsal@aurivia.ai</span>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.4a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.62h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+90 (212) 000 00 00</span>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Levent, İstanbul, Türkiye</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Ad Soyad</label>
+            <input type="text" placeholder="Adınız ve soyadınız" />
+          </div>
+          <div class="form-group">
+            <label>Kurum</label>
+            <input type="text" placeholder="Kurum adı" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Kurumsal E-posta</label>
+          <input type="email" placeholder="isim@kurum.com.tr" />
+        </div>
+        <div class="form-group">
+          <label>Kurum Büyüklüğü</label>
+          <select>
+            <option value="">Seçiniz</option>
+            <option>1-50 Çalışan</option>
+            <option>50-250 Çalışan</option>
+            <option>250-1000 Çalışan</option>
+            <option>1000+ Çalışan</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Mesajınız</label>
+          <textarea placeholder="Kurumunuzun ihtiyaçlarını ve beklentilerinizi paylaşın..." rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn-hero-primary" style="width:100%;justify-content:center;">
+          <span class="btn-glow"></span>
+          <span>Demo Talep Et</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:1rem;">
+          <div class="logo-orb"></div>
+          <span class="logo-text">AURIVIA</span>
+          <span class="logo-tag">AI LEGAL OS</span>
+        </div>
+        <p>Türkiye'nin ilk yapay zekâ destekli hukuk işletim sistemi. Kurumsal hukuki operasyonları analiz eden, öngören ve otomatikleştiren AI altyapısı.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Platform</h5>
+        <a href="#">Sözleşme Zekâ Motoru</a>
+        <a href="#">Due Diligence Motoru</a>
+        <a href="#">Süreç Otomasyonu</a>
+        <a href="#">Sanal Veri Odası</a>
+        <a href="#">Risk & Uyumluluk</a>
+      </div>
+      <div class="footer-col">
+        <h5>Çözümler</h5>
+        <a href="#">Hukuk Departmanları</a>
+        <a href="#">Avukatlık Büroları</a>
+        <a href="#">Finans Sektörü</a>
+        <a href="#">Teknoloji Şirketleri</a>
+        <a href="#">Kamu Kurumları</a>
+      </div>
+      <div class="footer-col">
+        <h5>Şirket</h5>
+        <a href="#">Hakkımızda</a>
+        <a href="#">Kariyer</a>
+        <a href="#">Basın Kiti</a>
+        <a href="#">KVKK Politikası</a>
+        <a href="#">Gizlilik Politikası</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AURIVIA AI Legal OS. Tüm hakları saklıdır.</p>
+      <p>KVKK Uyumlu · ISO 27001 · SOC 2 Type II</p>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
